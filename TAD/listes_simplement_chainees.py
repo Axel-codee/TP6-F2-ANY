@@ -250,12 +250,10 @@ class ListeChainee:
 
 
 def afficher_legende_simple(data) :
-    """ TODO : Afficher “affichage par callback” """
-    pass
+    print("affichage par callback")
 
-def afficher_data_simple(indice,data): 
-    """ TODO : Afficher ‘(indice) data ->’ """
-    pass
+def afficher_data_simple(indice,data):
+     print(f"({indice}) {data} ->", end=" ")
 
 def tests():
 
@@ -266,7 +264,7 @@ def tests():
     # --------------------------------------------------
     print("\n--- 1. CRÉATION DES LISTES ---")
 
-    L = ListeChainee("L") # TODO : passer les fonctions d'affichage en paramètre des constructeurs"
+    L = ListeChainee("L", afficher_legende_simple, afficher_data_simple) # TODO : passer les fonctions d'affichage en paramètre des constructeurs"
     L1 = ListeChainee("L1")
     L2 = ListeChainee("L2")
 
